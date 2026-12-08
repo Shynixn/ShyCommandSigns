@@ -1,5 +1,13 @@
 # Changelog
 
+## Release 1.8.0
+
+### Changes
+
+* #22 Added support for Minecraft 26.4.x
+
+---
+
 ## Release 1.7.0
 
 ### Changes
