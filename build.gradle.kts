@@ -151,7 +151,7 @@ fun registerPluginJar(
                 "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v1_21_R6/**",
                 "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v1_21_R7/**",
                 "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v26_1_R1/**",
-                "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v26_1_R2/**",
+                "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v26_2_R1/**",
                 "com/github/shynixn/shycommandsigns/lib/com/github/shynixn/mcutils/packet/nms/v26_3_R1/**"
             )
             for (path in oldNmsPaths) exclude(path)
